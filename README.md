@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/portfolio-gold.gif" alt="Wesley de Carvalho — desenvolvimento, produtos e inteligência artificial" width="100%" />
+  <img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/cabecalho-animado.gif" alt="Wesley de Carvalho — desenvolvimento, produtos e inteligência artificial" width="100%" />
 </p>
 
 <p align="center">
@@ -19,19 +19,24 @@ Sou **Wesley de Carvalho**, desenvolvedor Full Stack de Porto Feliz, SP. Crio pr
 
 <br>
 
+<p align="center"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/divisor-animado.gif" alt="" width="100%" /></p>
+
 ## Projetos em destaque
 
 Uma seleção de experiências que conectam tecnologia, negócios e criatividade. Selecione um projeto para conhecer o site.
 
-<a href="https://zakanfit.fincontrolx.com.br/"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/destaque-zakan-fit.gif" alt="Zakan Fit — tecnologia para uma vida em movimento; visitar site" width="100%" /></a>
-
-<a href="https://cyber-security.fincontrolx.com.br/"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/destaque-cyber-security.gif" alt="Cyber Security — segurança e continuidade para negócios; visitar site" width="100%" /></a>
-
-<a href="https://estagiopro.fincontrolx.com.br/"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/destaque-estagio-pro.gif" alt="Estágio Pro — ferramentas para a jornada acadêmica; visitar site" width="100%" /></a>
-
-<a href="https://prof-matematica.fincontrolx.com.br/"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/destaque-prof-matematica.gif" alt="Prof. Matemática — aprendizado com clareza e propósito; visitar site" width="100%" /></a>
-
-<a href="https://teacherleticia.fincontrolx.com.br/"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/destaque-teacher-leticia.gif" alt="Teacher Letícia — conteúdo e recursos para alunos; visitar site" width="100%" /></a>
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="https://zakanfit.fincontrolx.com.br/"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/public/previews/zakanfit.webp" alt="Prévia animada de Zakan Fit" width="100%" /></a><br /><strong>Zakan Fit</strong><br /><sub>Treinos e gestão para academias</sub><br /><br /><a href="https://zakanfit.fincontrolx.com.br/">Abrir site ↗</a></td>
+    <td align="center" width="33%"><a href="https://cyber-security.fincontrolx.com.br/"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/public/previews/cyber-security.webp" alt="Prévia animada de Cyber Security" width="100%" /></a><br /><strong>Cyber Security</strong><br /><sub>Segurança digital para empresas</sub><br /><br /><a href="https://cyber-security.fincontrolx.com.br/">Abrir site ↗</a></td>
+    <td align="center" width="33%"><a href="https://estagiopro.fincontrolx.com.br/"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/public/previews/estagiopro.webp" alt="Prévia animada de Estágio Pro" width="100%" /></a><br /><strong>Estágio Pro</strong><br /><sub>TCC, estágio e ferramentas ABNT</sub><br /><br /><a href="https://estagiopro.fincontrolx.com.br/">Abrir site ↗</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="https://prof-matematica.fincontrolx.com.br/"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/public/previews/prof-matematica.webp" alt="Prévia animada de Prof. Matemática" width="100%" /></a><br /><strong>Prof. Matemática</strong><br /><sub>Aulas particulares e diagnóstico</sub><br /><br /><a href="https://prof-matematica.fincontrolx.com.br/">Abrir site ↗</a></td>
+    <td align="center" width="33%"><a href="https://teacherleticia.fincontrolx.com.br/"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/public/previews/teacherleticia.webp" alt="Prévia animada de Teacher Letícia" width="100%" /></a><br /><strong>Teacher Letícia</strong><br /><sub>Aulas particulares de inglês</sub><br /><br /><a href="https://teacherleticia.fincontrolx.com.br/">Abrir site ↗</a></td>
+    <td align="center" width="33%"><strong>FinControlX</strong><br /><sub>Ecossistema de produtos digitais</sub><br /><br /><a href="https://fincontrolx.com.br/">Conhecer o ecossistema ↗</a></td>
+  </tr>
+</table>
 
 <br>
 

@@ -1,0 +1,70 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <radialGradient id="goldGlow" cx="50%" cy="48%" r="50%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.28">
+        <animate attributeName="stop-opacity" values="0.16;0.34;0.16" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="60%" stop-color="#B45309" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="goldWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.05" />
+      <stop offset="35%" stop-color="#FACC15" stop-opacity="0.85" />
+      <stop offset="65%" stop-color="#FEF08A" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0.05" />
+    </linearGradient>
+
+    
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="60%" stop-color="#FAFAFA" />
+      <stop offset="100%" stop-color="#FDE68A" />
+    </linearGradient>
+
+    
+    <linearGradient id="borderGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#27272A" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0.35" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="1200" height="320" rx="20" fill="#09090B" />
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="19.5" stroke="url(#borderGold)" />
+
+  
+  <ellipse cx="600" cy="145" rx="480" ry="155" fill="url(#goldGlow)" />
+
+  
+  <path d="M-200 232 Q 100 182, 400 232 T 1000 232 T 1600 232" stroke="url(#goldWave)" stroke-width="2" fill="none">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="9s" repeatCount="indefinite" />
+  </path>
+
+  
+  <path d="M-200 252 Q 100 296, 400 252 T 1000 252 T 1600 252" stroke="url(#goldWave)" stroke-width="1.2" opacity="0.55" fill="none">
+    <animateTransform attributeName="transform" type="translate" from="-600 0" to="0 0" dur="13s" repeatCount="indefinite" />
+  </path>
+
+  
+  <rect x="495" y="52" width="210" height="28" rx="14" fill="#121215" stroke="#D4AF37" stroke-opacity="0.55" />
+  <circle cx="515" cy="66" r="3.5" fill="#FACC15">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <text x="606" y="70" fill="#FDE68A" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.6" text-anchor="middle">
+    PRODUTOS DIGITAIS
+  </text>
+
+  
+  <text x="600" y="142" fill="url(#titleGrad)" font-family="system-ui, -apple-system, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.5" text-anchor="middle">
+    Wesley de Carvalho
+  </text>
+
+  
+  <text x="600" y="182" fill="#D4D4D8" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+    Desenvolvimento Full Stack, automação e experiências digitais.
+  </text>
+</svg>
