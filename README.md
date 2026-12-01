@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/cabecalho-fluido.webp" alt="Wesley de Carvalho — desenvolvimento, produtos e inteligência artificial" width="100%" />
+  <img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/cabecalho-posicionamento.webp" alt="Wesley de Carvalho — arquitetura de sistemas, SaaS e automação com IA" width="100%" />
 </p>
 
 <p align="center">
@@ -9,21 +9,13 @@
   <a href="mailto:wesleyccs24@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-171717?style=for-the-badge&logo=gmail&logoColor=D6B97D" alt="Enviar e-mail" /></a>
 </p>
 
-<br>
-
-## Sobre mim
-
-Sou **Wesley de Carvalho**, desenvolvedor Full Stack de Porto Feliz, SP. Crio produtos digitais para pessoas e negócios — de plataformas SaaS e experiências educacionais a automações e ferramentas de segurança.
-
-**Estratégia, design e tecnologia em movimento:** da primeira ideia à evolução de um produto em uso.
-
-<br>
+<p align="center"><strong>Arquitetura de sistemas · SaaS · Automação e IA</strong><br />Do desenvolvimento Full Stack à automação de processos e à educação em matemática e tecnologia.</p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/divisor-fluido.webp" alt="" width="100%" /></p>
 
-## Projetos em destaque
+## Plataformas em destaque
 
-Uma seleção de experiências que conectam tecnologia, negócios e criatividade. Selecione um projeto para conhecer o site.
+Produtos e experiências em produção. Selecione um cartão para conhecer a aplicação.
 
 <table>
   <tr>
@@ -40,9 +32,23 @@ Uma seleção de experiências que conectam tecnologia, negócios e criatividade
 
 <br>
 
+## Sobre mim
+
+Sou **Wesley de Carvalho**, desenvolvedor Full Stack de Porto Feliz, SP. Trabalho com arquitetura de sistemas, produtos SaaS, automação de processos e experiências educacionais. Minha atuação reúne desenvolvimento, tecnologia aplicada e ensino de matemática.
+
+## Como o ecossistema ganha forma
+
+Cada produto tem suas próprias necessidades. Estas são algumas das peças que utilizo em diferentes projetos:
+
+- **Aplicações e interfaces:** Next.js, React e Vercel para entregar experiências digitais.
+- **Dados e autenticação:** Supabase e PostgreSQL para estruturar informações e acesso.
+- **Automação e IA:** Python, Playwright e modelos de linguagem para criar fluxos e ferramentas inteligentes.
+- **Experiências conversacionais:** o projeto Mark explora a conexão entre IA e WhatsApp no ecossistema FinControlX.
+
+<br>
+
 ## Mais experiências
 
-- [**FinControlX**](https://fincontrolx.com.br/) — plataforma de controle e inteligência financeira.
 - [**Suporte Ajuda**](https://suporteajuda.fincontrolx.com.br/) — atendimento, produtividade e automação.
 - [**PrintForge 3D**](https://print3d.fincontrolx.com.br/) — criação e visualização para impressão 3D.
 - [**Passagens Baratas**](https://passagens.fincontrolx.com.br/) — busca e comparação de passagens aéreas.
@@ -67,6 +73,7 @@ Uma seleção de experiências que conectam tecnologia, negócios e criatividade
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-191919?style=for-the-badge&logo=postgresql&logoColor=D6B97D" />
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-191919?style=for-the-badge&logo=tailwindcss&logoColor=D6B97D" />
   <img alt="Three.js" src="https://img.shields.io/badge/Three.js-191919?style=for-the-badge&logo=threedotjs&logoColor=D6B97D" />
+  <img alt="Playwright" src="https://img.shields.io/badge/Playwright_RPA-191919?style=for-the-badge&logo=playwright&logoColor=D6B97D" />
   <img alt="Vercel" src="https://img.shields.io/badge/Vercel-191919?style=for-the-badge&logo=vercel&logoColor=D6B97D" />
 </p>
 
