@@ -23,27 +23,23 @@ Sou **Wesley de Carvalho**, desenvolvedor Full Stack de Porto Feliz, SP. Crio pr
 
 Uma seleção de experiências que conectam tecnologia, negócios e criatividade. Selecione um projeto para conhecer o site.
 
-<a href="https://fincontrolx.com.br"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/projeto-01.png" alt="FinControlX — inteligência financeira; visitar site" width="100%" /></a>
+<a href="https://zakanfit.fincontrolx.com.br/"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/destaque-zakan-fit.gif" alt="Zakan Fit — tecnologia para uma vida em movimento; visitar site" width="100%" /></a>
 
-<a href="https://cyber-security.fincontrolx.com.br/"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/projeto-02.png" alt="CyberSecurity — segurança e continuidade; visitar site" width="100%" /></a>
+<a href="https://cyber-security.fincontrolx.com.br/"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/destaque-cyber-security.gif" alt="Cyber Security — segurança e continuidade para negócios; visitar site" width="100%" /></a>
 
-<a href="https://suporteajuda.fincontrolx.com.br/"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/projeto-03.png" alt="Suporte Ajuda — atendimento e automação; visitar site" width="100%" /></a>
+<a href="https://estagiopro.fincontrolx.com.br/"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/destaque-estagio-pro.gif" alt="Estágio Pro — ferramentas para a jornada acadêmica; visitar site" width="100%" /></a>
 
-<a href="https://print3d.fincontrolx.com.br/"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/projeto-04.png" alt="PrintForge 3D — criatividade em três dimensões; visitar site" width="100%" /></a>
+<a href="https://prof-matematica.fincontrolx.com.br/"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/destaque-prof-matematica.gif" alt="Prof. Matemática — aprendizado com clareza e propósito; visitar site" width="100%" /></a>
+
+<a href="https://teacherleticia.fincontrolx.com.br/"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/destaque-teacher-leticia.gif" alt="Teacher Letícia — conteúdo e recursos para alunos; visitar site" width="100%" /></a>
 
 <br>
 
 ## Mais experiências
 
-**Educação & carreira**
-
-- [**Estágio Pro**](https://estagiopro.fincontrolx.com.br/) — ferramentas e conteúdo para a jornada acadêmica.
-- [**Teacher Letícia Pro**](https://teacherleticia.fincontrolx.com.br/) — conteúdos e recursos educacionais.
-- [**Prof. Wesley — Matemática**](https://prof-matematica.fincontrolx.com.br/) — aulas particulares e diagnóstico interativo.
-
-**Produtos & negócios**
-
-- [**Zakan Fit**](https://zakanfit.fincontrolx.com.br/) — tecnologia aplicada à experiência fitness.
+- [**FinControlX**](https://fincontrolx.com.br/) — plataforma de controle e inteligência financeira.
+- [**Suporte Ajuda**](https://suporteajuda.fincontrolx.com.br/) — atendimento, produtividade e automação.
+- [**PrintForge 3D**](https://print3d.fincontrolx.com.br/) — criação e visualização para impressão 3D.
 - [**Passagens Baratas**](https://passagens.fincontrolx.com.br/) — busca e comparação de passagens aéreas.
 - [**Chocolamor**](https://chocolamor.fincontrolx.com.br/) — vitrine digital de chocolates artesanais.
 - [**Lidiane Miranda**](https://www.lidianemiranda.com.br/) — presença digital e conexão com clientes.
