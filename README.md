@@ -1,28 +1,28 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/wesley-animated.gif" alt="Wesley de Carvalho — Full Stack, produtos digitais, IA e segurança" width="100%" />
+  <img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/wesley-studio.gif" alt="Wesley de Carvalho — Full Stack, produtos digitais, IA e segurança" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://fincontrolx.com.br"><img alt="Ecossistema FinControlX" src="https://img.shields.io/badge/ECOSSISTEMA-FinControlX-7159F8?style=for-the-badge" /></a>
-  <a href="https://www.linkedin.com/in/wesleyccs"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Conectar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://wa.me/5511999397997"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-Conversar-20B981?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
-  <a href="mailto:wesleyccs24@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-Enviar-EA4B8B?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://fincontrolx.com.br">Ecossistema</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/wesleyccs">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://wa.me/5511999397997">WhatsApp</a> &nbsp; · &nbsp;
+  <a href="mailto:wesleyccs24@gmail.com">E-mail</a>
 </p>
 
-<p align="center"><strong>Transformo ideias em produtos digitais que conectam tecnologia, experiência e propósito.</strong></p>
-<p align="center">Full Stack Developer · Produtos digitais · Automação & IA · Segurança da informação</p>
+<p align="center"><strong>Ideias ganham forma. Produtos ganham vida.</strong></p>
+<p align="center">Desenvolvimento Full Stack · Produtos digitais · Automação & IA</p>
 
 ---
 
-## ✦ Olá, eu sou o Wesley
+## Sobre
 
 Sou desenvolvedor Full Stack e trabalho na construção de experiências digitais, de plataformas SaaS e e-commerce a aplicações educacionais, automações e ferramentas de segurança. Gosto de unir interfaces cuidadosas, tecnologia e soluções que façam sentido para pessoas e negócios.
 
 **Da ideia ao produto:** estratégia, desenvolvimento, integrações e evolução contínua. Trabalho a partir de Porto Feliz, SP, com projetos para todo o Brasil.
 
-## 🚀 Projetos em destaque
+## Projetos selecionados
 
-### 💜 Produtos, segurança & tecnologia
+### Produtos, segurança e tecnologia
 
 **[FinControlX ↗](https://fincontrolx.com.br)**<br>
 Plataforma de controle e inteligência financeira, com painéis e recursos para acompanhar informações do negócio.<br>
@@ -40,7 +40,7 @@ Central de atendimento conectada a ferramentas de produtividade, produção cria
 Experiência para criação e impressão 3D, com visualização interativa e recursos de inteligência artificial.<br>
 `3D` `Three.js` `IA`
 
-### ✨ Experiências para pessoas & negócios
+### Experiências para pessoas e negócios
 
 | Projeto | A experiência |
 | :--- | :--- |
@@ -55,13 +55,13 @@ Experiência para criação e impressão 3D, com visualização interativa e rec
 
 <sub>Alguns projetos possuem código privado; os links acima levam às experiências públicas.</sub>
 
-### 🎬 Mais do ecossistema
+### Mais do ecossistema
 
 [**Viral Cuts Pro ↗**](https://github.com/PAGUESEGURO/Viral-Cuts-Pro-Releases) — releases de uma ferramenta voltada à produção de cortes verticais e conteúdo em vídeo.
 
 ---
 
-## 🛠️ Tecnologias que fazem parte da jornada
+## Tecnologias
 
 <p>
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=white" />
@@ -77,7 +77,7 @@ Experiência para criação e impressão 3D, com visualização interativa e rec
   <img alt="Vercel" src="https://img.shields.io/badge/Vercel-111827?style=flat-square&logo=vercel&logoColor=white" />
 </p>
 
-## 💬 Vamos construir algo juntos?
+## Vamos construir algo juntos?
 
 Se você tem uma ideia, precisa evoluir um produto ou busca criar uma nova experiência digital, vamos conversar.
 
