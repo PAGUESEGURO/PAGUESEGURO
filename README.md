@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/cabecalho-animado.gif" alt="Wesley de Carvalho — desenvolvimento, produtos e inteligência artificial" width="100%" />
+  <img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/cabecalho-fluido.webp" alt="Wesley de Carvalho — desenvolvimento, produtos e inteligência artificial" width="100%" />
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@ Sou **Wesley de Carvalho**, desenvolvedor Full Stack de Porto Feliz, SP. Crio pr
 
 <br>
 
-<p align="center"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/divisor-animado.gif" alt="" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/divisor-fluido.webp" alt="" width="100%" /></p>
 
 ## Projetos em destaque
 
