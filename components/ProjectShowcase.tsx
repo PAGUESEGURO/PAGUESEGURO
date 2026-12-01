@@ -6,6 +6,7 @@ const projects = [
   { name: "Estágio Pro", slug: "estagiopro", url: "https://estagiopro.fincontrolx.com.br/", description: "Ferramentas e orientação para a jornada acadêmica." },
   { name: "Prof. Matemática", slug: "prof-matematica", url: "https://prof-matematica.fincontrolx.com.br/", description: "Aulas particulares e diagnóstico de matemática." },
   { name: "Teacher Letícia", slug: "teacherleticia", url: "https://teacherleticia.fincontrolx.com.br/", description: "Conteúdo e recursos para alunos de inglês." },
+  { name: "FinControlX", slug: "fincontrolx", url: "https://fincontrolx.com.br/", description: "Plataforma de controle e inteligência financeira." },
 ] as const;
 
 /** Copy public/previews to the consuming Next.js app's public/previews directory. */

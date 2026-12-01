@@ -17,6 +17,7 @@ SITES = [
     ("estagiopro", "https://estagiopro.fincontrolx.com.br/"),
     ("prof-matematica", "https://prof-matematica.fincontrolx.com.br/"),
     ("teacherleticia", "https://teacherleticia.fincontrolx.com.br/"),
+    ("fincontrolx", "https://fincontrolx.com.br/"),
 ]
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -29,12 +30,15 @@ def encode(source: Path, target: Path, *options: str) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=ROOT / "public" / "previews")
+    parser.add_argument("--site", choices=[slug for slug, _ in SITES], help="Captura somente o projeto selecionado")
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     failures = []
     with tempfile.TemporaryDirectory(prefix="profile-previews-") as temp, sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         for slug, url in SITES:
+            if args.site and slug != args.site:
+                continue
             context = browser.new_context(viewport={"width": 1280, "height": 800},
                                           record_video_dir=temp,
                                           record_video_size={"width": 1280, "height": 800})

@@ -34,7 +34,7 @@ Uma seleção de experiências que conectam tecnologia, negócios e criatividade
   <tr>
     <td align="center" width="33%"><a href="https://prof-matematica.fincontrolx.com.br/"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/public/previews/prof-matematica.webp?v=2" alt="Prévia animada de Prof. Matemática" width="100%" /></a><br /><strong>Prof. Matemática</strong><br /><sub>Aulas particulares e diagnóstico</sub><br /><br /><a href="https://prof-matematica.fincontrolx.com.br/">Abrir site ↗</a></td>
     <td align="center" width="33%"><a href="https://teacherleticia.fincontrolx.com.br/"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/public/previews/teacherleticia.webp?v=2" alt="Prévia animada de Teacher Letícia" width="100%" /></a><br /><strong>Teacher Letícia</strong><br /><sub>Aulas particulares de inglês</sub><br /><br /><a href="https://teacherleticia.fincontrolx.com.br/">Abrir site ↗</a></td>
-    <td align="center" width="33%"><strong>FinControlX</strong><br /><sub>Ecossistema de produtos digitais</sub><br /><br /><a href="https://fincontrolx.com.br/">Conhecer o ecossistema ↗</a></td>
+    <td align="center" width="33%"><a href="https://fincontrolx.com.br/"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/public/previews/fincontrolx.webp" alt="Prévia animada de FinControlX" width="100%" /></a><br /><strong>FinControlX</strong><br /><sub>Controle e inteligência financeira</sub><br /><br /><a href="https://fincontrolx.com.br/">Abrir site ↗</a></td>
   </tr>
 </table>
 
