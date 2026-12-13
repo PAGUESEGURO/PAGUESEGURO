@@ -1,6 +1,6 @@
 # Prévias dos projetos
 
-O perfil usa o cabeçalho vetorial `assets/perfil.svg` e uma imagem estática do ConcursoPro em `public/previews/concursopro.jpg`. Mantenha a imagem vinculada à aplicação e atualize o texto alternativo quando a jornada mudar.
+O perfil usa o cabeçalho vetorial `assets/assinatura.svg` e uma imagem estática do ConcursoPro em `public/previews/concursopro.jpg`. Mantenha a imagem vinculada à aplicação e atualize o texto alternativo quando a jornada mudar.
 
 ## Capturar a página publicada
 

@@ -8,10 +8,16 @@
 
 O README combina imagens estáticas e links individuais. O site oferece controles de vídeo e carrega a física 3D e os efeitos em pixel art apenas quando solicitados.
 
+## A assinatura de Wesley
+
+[assinatura.py](../scripts/assinatura.py) calcula os pontos da curva de `f(x) = (x² − 1)²`. Os mínimos em −1 e 1 tocam o eixo horizontal. O máximo local em 0 forma o meio do W. O SVG usa a mesma escala nos dois eixos e mostra a curva inteira mesmo sem animação. Os contornos das letras usam Space Grotesk e Manrope, instaladas com o portfólio.
+
+Para regenerar a assinatura, instale as dependências de `portfolio/` com `npm ci` e as de `scripts/requirements-visuals.txt` no ambiente Python. Na raiz, rode `python scripts/assinatura.py`. O calendário e o cabeçalho respeitam a preferência por movimento reduzido.
+
 ## Atividade
 
 - [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats) gera os dois cartões. Ajuste a constante `theme` em [catalog.mjs](../scripts/catalog.mjs) para trocar o fundo, as bordas, os ícones e o texto diretamente pela URL. A disponibilidade e a atualização dos números dependem do serviço externo.
-- [Platane/snk](https://github.com/Platane/snk) produz os SVGs claro e escuro de contribuições. O [workflow](../.github/workflows/snake.yml) publica na branch `output` a cada 12 horas.
+- [Platane/snk](https://github.com/Platane/snk) fornece o calendário de contribuições. O script [board.py](../scripts/board.py) lê as intensidades originais e calcula uma rota que volta ao ponto de partida sem cruzar o próprio corpo. As semanas parciais têm casas neutras nas extremidades para completar o tabuleiro. Os SVGs claro e escuro usam o mesmo fundo azul-marinho, com contornos diferentes para cada tema. O [workflow](../.github/workflows/snake.yml) publica na branch `output` a cada 12 horas.
 - [Awesome GitHub Profile README](https://github.com/abhisheknaiidu/awesome-github-profile-readme) serviu de referência para a organização dos destaques e das estatísticas.
 
 ## Bastidores e estúdio

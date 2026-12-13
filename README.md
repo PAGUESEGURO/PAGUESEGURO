@@ -1,7 +1,9 @@
 <!-- Gerado por scripts/catalog.mjs a partir de portfolio/projects.json -->
-<img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/perfil.svg" alt="Wesley de Carvalho · Desenvolvedor Full Stack · SaaS e automação com IA" width="100%" />
+<img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/assinatura.svg" alt="Olá, eu sou Wesley de Carvalho. Desenvolvedor full stack e professor de matemática. O W de Wesley é o gráfico da função f(x) = (x² − 1)²." width="100%" />
 
-Sou desenvolvedor Full Stack e professor de matemática em Porto Feliz, SP. Construo aplicações web com **TypeScript, React, Next.js e PostgreSQL** e automatizo processos com **Python**.
+Dou aulas de **matemática** em Porto Feliz (SP) e crio aplicações web com **TypeScript, React, Next.js e PostgreSQL**.
+
+Na lousa, a curva de `f(x) = (x² − 1)²` desenha o **W** de Wesley. Aqui, [usei Python e SVG para dar movimento ao traço](https://github.com/PAGUESEGURO/PAGUESEGURO/blob/main/scripts/assinatura.py).
 
 **[Ver os sete projetos em movimento ↗](https://pagueseguro.github.io/PAGUESEGURO/#projetos)** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/wesleyccs) &nbsp; · &nbsp; [WhatsApp](https://wa.me/5511999397997) &nbsp; · &nbsp; [E-mail](mailto:wesleyccs24@gmail.com)
 
@@ -67,13 +69,13 @@ Sou desenvolvedor Full Stack e professor de matemática em Porto Feliz, SP. Cons
 ## Atividade no GitHub
 
 <p align="center">
-  <a href="https://github.com/PAGUESEGURO?tab=overview"><img src="https://github-readme-stats.vercel.app/api?username=PAGUESEGURO&amp;locale=pt-br&amp;bg_color=111214&amp;title_color=EAC78C&amp;text_color=E8E9EE&amp;icon_color=EAC78C&amp;border_color=393633&amp;border_radius=14&amp;disable_animations=true&amp;show_icons=true&amp;hide_rank=true&amp;hide=stars,issues,prs,contribs&amp;include_all_commits=true&amp;custom_title=Atividade%20p%C3%BAblica&amp;card_width=360&amp;line_height=37" width="48%" alt="Commits públicos no GitHub" /></a>
-  <a href="https://github.com/PAGUESEGURO?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PAGUESEGURO&amp;locale=pt-br&amp;bg_color=111214&amp;title_color=EAC78C&amp;text_color=E8E9EE&amp;icon_color=EAC78C&amp;border_color=393633&amp;border_radius=14&amp;disable_animations=true&amp;layout=compact&amp;card_width=360&amp;custom_title=Linguagens%20p%C3%BAblicas" width="48%" alt="Linguagens dos repositórios públicos" /></a>
+  <a href="https://github.com/PAGUESEGURO?tab=overview"><img src="https://github-readme-stats.vercel.app/api?username=PAGUESEGURO&amp;locale=pt-br&amp;bg_color=0B1423&amp;title_color=FFD893&amp;text_color=EEF3FD&amp;icon_color=62E6C3&amp;border_color=293D58&amp;border_radius=14&amp;disable_animations=true&amp;show_icons=true&amp;hide_rank=true&amp;hide=stars,issues,prs,contribs&amp;include_all_commits=true&amp;cache_seconds=43200&amp;custom_title=Atividade%20p%C3%BAblica&amp;card_width=360&amp;line_height=37" width="48%" alt="Commits públicos no GitHub" /></a>
+  <a href="https://github.com/PAGUESEGURO?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PAGUESEGURO&amp;locale=pt-br&amp;bg_color=0B1423&amp;title_color=FFD893&amp;text_color=EEF3FD&amp;icon_color=62E6C3&amp;border_color=293D58&amp;border_radius=14&amp;disable_animations=true&amp;layout=compact&amp;card_width=360&amp;custom_title=Linguagens%20p%C3%BAblicas" width="48%" alt="Linguagens dos repositórios públicos" /></a>
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/output/github-contribution-grid-snake.svg" alt="Animação das contribuições de Wesley no GitHub" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/output/contribuicoes-noite.svg" />
+  <img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/output/contribuicoes.svg" alt="Animação das contribuições de Wesley no GitHub" width="100%" />
 </picture>
 
 <sub>Os cartões usam dados públicos. O gráfico de contribuições é atualizado duas vezes por dia.</sub>

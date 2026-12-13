@@ -16,12 +16,12 @@ const fincontrolx = projects.find((project) => project.id === "fincontrolx");
 assert.ok(fincontrolx, "O rodapé precisa do link do FinControlX.");
 const stats = "https://github-readme-stats.vercel.app/api";
 const theme =
-  "username=PAGUESEGURO&locale=pt-br&bg_color=111214&title_color=EAC78C&text_color=E8E9EE&icon_color=EAC78C&border_color=393633&border_radius=14&disable_animations=true";
+  "username=PAGUESEGURO&locale=pt-br&bg_color=0B1423&title_color=FFD893&text_color=EEF3FD&icon_color=62E6C3&border_color=293D58&border_radius=14&disable_animations=true";
 const statCard =
   stats +
   "?" +
   theme +
-  "&show_icons=true&hide_rank=true&hide=stars,issues,prs,contribs&include_all_commits=true&custom_title=Atividade%20p%C3%BAblica&card_width=360&line_height=37";
+  "&show_icons=true&hide_rank=true&hide=stars,issues,prs,contribs&include_all_commits=true&cache_seconds=43200&custom_title=Atividade%20p%C3%BAblica&card_width=360&line_height=37";
 const languages =
   stats +
   "/top-langs/?" +
@@ -60,9 +60,11 @@ for (let i = 0; i < others.length; i += 2) {
   );
 }
 const readme = `<!-- Gerado por scripts/catalog.mjs a partir de portfolio/projects.json -->
-<img src="${media}/main/assets/perfil.svg" alt="Wesley de Carvalho · Desenvolvedor Full Stack · SaaS e automação com IA" width="100%" />
+<img src="${media}/main/assets/assinatura.svg" alt="Olá, eu sou Wesley de Carvalho. Desenvolvedor full stack e professor de matemática. O W de Wesley é o gráfico da função f(x) = (x² − 1)²." width="100%" />
 
-Sou desenvolvedor Full Stack e professor de matemática em Porto Feliz, SP. Construo aplicações web com **TypeScript, React, Next.js e PostgreSQL** e automatizo processos com **Python**.
+Dou aulas de **matemática** em Porto Feliz (SP) e crio aplicações web com **TypeScript, React, Next.js e PostgreSQL**.
+
+Na lousa, a curva de \`f(x) = (x² − 1)²\` desenha o **W** de Wesley. Aqui, [usei Python e SVG para dar movimento ao traço](${profile}/PAGUESEGURO/blob/main/scripts/assinatura.py).
 
 **[Ver os sete projetos em movimento ↗](${gallery})** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/wesleyccs) &nbsp; · &nbsp; [WhatsApp](https://wa.me/5511999397997) &nbsp; · &nbsp; [E-mail](mailto:wesleyccs24@gmail.com)
 
@@ -98,8 +100,8 @@ ${pairs.join("\n")}
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="${media}/output/github-contribution-grid-snake-dark.svg" />
-  <img src="${media}/output/github-contribution-grid-snake.svg" alt="Animação das contribuições de Wesley no GitHub" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="${media}/output/contribuicoes-noite.svg" />
+  <img src="${media}/output/contribuicoes.svg" alt="Animação das contribuições de Wesley no GitHub" width="100%" />
 </picture>
 
 <sub>Os cartões usam dados públicos. O gráfico de contribuições é atualizado duas vezes por dia.</sub>
