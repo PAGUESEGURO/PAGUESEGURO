@@ -16,7 +16,7 @@ Para regenerar a assinatura, instale as dependências de `portfolio/` com `npm c
 
 ## Atividade
 
-- [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats) gera os dois cartões. Ajuste a constante `theme` em [catalog.mjs](../scripts/catalog.mjs) para trocar o fundo, as bordas, os ícones e o texto diretamente pela URL. A disponibilidade e a atualização dos números dependem do serviço externo.
+- [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats) gera os dois cartões. Ajuste a constante `THEME` em [cards.py](../scripts/cards.py) para trocar o fundo, as bordas, os ícones e o texto diretamente pela URL. A cada execução, o script verifica se as métricas estão presentes no SVG. Em caso de falha do serviço externo, mantém a última versão válida publicada em `output`.
 - [Platane/snk](https://github.com/Platane/snk) fornece o calendário de contribuições. O script [board.py](../scripts/board.py) lê as intensidades originais e calcula uma rota que volta ao ponto de partida sem cruzar o próprio corpo. As semanas parciais têm casas neutras nas extremidades para completar o tabuleiro. Os SVGs claro e escuro usam o mesmo fundo azul-marinho, com contornos diferentes para cada tema. O [workflow](../.github/workflows/snake.yml) publica na branch `output` a cada 12 horas.
 - [Awesome GitHub Profile README](https://github.com/abhisheknaiidu/awesome-github-profile-readme) serviu de referência para a organização dos destaques e das estatísticas.
 

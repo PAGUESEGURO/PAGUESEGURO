@@ -14,20 +14,6 @@ const site = "https://pagueseguro.github.io/PAGUESEGURO/";
 const gallery = site + "#projetos";
 const fincontrolx = projects.find((project) => project.id === "fincontrolx");
 assert.ok(fincontrolx, "O rodapé precisa do link do FinControlX.");
-const stats = "https://github-readme-stats.vercel.app/api";
-const theme =
-  "username=PAGUESEGURO&locale=pt-br&bg_color=0B1423&title_color=FFD893&text_color=EEF3FD&icon_color=62E6C3&border_color=293D58&border_radius=14&disable_animations=true";
-const statCard =
-  stats +
-  "?" +
-  theme +
-  "&show_icons=true&hide_rank=true&hide=stars,issues,prs,contribs&include_all_commits=true&cache_seconds=43200&custom_title=Atividade%20p%C3%BAblica&card_width=360&line_height=37";
-const languages =
-  stats +
-  "/top-langs/?" +
-  theme +
-  "&layout=compact&card_width=360&custom_title=Linguagens%20p%C3%BAblicas";
-const esc = (value) => value.replaceAll("&", "&amp;");
 const poster = (p) => media + "/main/public/previews/" + p.id + ".jpg";
 
 assert.equal(projects.length, 7);
@@ -95,8 +81,8 @@ ${pairs.join("\n")}
 ## Atividade no GitHub
 
 <p align="center">
-  <a href="${profile}?tab=overview"><img src="${esc(statCard)}" width="48%" alt="Commits públicos no GitHub" /></a>
-  <a href="${profile}?tab=repositories"><img src="${esc(languages)}" width="48%" alt="Linguagens dos repositórios públicos" /></a>
+  <a href="${profile}?tab=overview"><img src="${media}/output/commits.svg" width="48%" alt="Commits públicos no GitHub" /></a>
+  <a href="${profile}?tab=repositories"><img src="${media}/output/linguagens.svg" width="48%" alt="Linguagens dos repositórios públicos" /></a>
 </p>
 
 <picture>
@@ -104,7 +90,7 @@ ${pairs.join("\n")}
   <img src="${media}/output/contribuicoes.svg" alt="Animação das contribuições de Wesley no GitHub" width="100%" />
 </picture>
 
-<sub>Os cartões usam dados públicos. O gráfico de contribuições é atualizado duas vezes por dia.</sub>
+<sub>Dados públicos do GitHub · Atualização programada a cada 12 horas.</sub>
 
 ## Bastidores do perfil
 

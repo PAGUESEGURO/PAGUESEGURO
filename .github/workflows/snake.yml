@@ -9,6 +9,7 @@ on:
     paths:
       - .github/workflows/snake.yml
       - scripts/board.py
+      - scripts/cards.py
       - scripts/test_board.py
 
 permissions:
@@ -38,6 +39,16 @@ jobs:
         run: |
           python3 scripts/test_board.py calendar/source.svg
           python3 scripts/board.py calendar/source.svg dist
+
+      - name: Recuperar os últimos cartões válidos
+        uses: actions/checkout@v4
+        with:
+          ref: output
+          path: previous
+          persist-credentials: false
+
+      - name: Validar os cartões públicos
+        run: python3 scripts/cards.py previous dist
 
       - name: Publicar somente os SVGs na branch output
         uses: crazy-max/ghaction-github-pages@v3.1.0

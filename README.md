@@ -69,8 +69,8 @@ Na lousa, a curva de `f(x) = (x² − 1)²` desenha o **W** de Wesley. Aqui, [us
 ## Atividade no GitHub
 
 <p align="center">
-  <a href="https://github.com/PAGUESEGURO?tab=overview"><img src="https://github-readme-stats.vercel.app/api?username=PAGUESEGURO&amp;locale=pt-br&amp;bg_color=0B1423&amp;title_color=FFD893&amp;text_color=EEF3FD&amp;icon_color=62E6C3&amp;border_color=293D58&amp;border_radius=14&amp;disable_animations=true&amp;show_icons=true&amp;hide_rank=true&amp;hide=stars,issues,prs,contribs&amp;include_all_commits=true&amp;cache_seconds=43200&amp;custom_title=Atividade%20p%C3%BAblica&amp;card_width=360&amp;line_height=37" width="48%" alt="Commits públicos no GitHub" /></a>
-  <a href="https://github.com/PAGUESEGURO?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PAGUESEGURO&amp;locale=pt-br&amp;bg_color=0B1423&amp;title_color=FFD893&amp;text_color=EEF3FD&amp;icon_color=62E6C3&amp;border_color=293D58&amp;border_radius=14&amp;disable_animations=true&amp;layout=compact&amp;card_width=360&amp;custom_title=Linguagens%20p%C3%BAblicas" width="48%" alt="Linguagens dos repositórios públicos" /></a>
+  <a href="https://github.com/PAGUESEGURO?tab=overview"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/output/commits.svg" width="48%" alt="Commits públicos no GitHub" /></a>
+  <a href="https://github.com/PAGUESEGURO?tab=repositories"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/output/linguagens.svg" width="48%" alt="Linguagens dos repositórios públicos" /></a>
 </p>
 
 <picture>
@@ -78,7 +78,7 @@ Na lousa, a curva de `f(x) = (x² − 1)²` desenha o **W** de Wesley. Aqui, [us
   <img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/output/contribuicoes.svg" alt="Animação das contribuições de Wesley no GitHub" width="100%" />
 </picture>
 
-<sub>Os cartões usam dados públicos. O gráfico de contribuições é atualizado duas vezes por dia.</sub>
+<sub>Dados públicos do GitHub · Atualização programada a cada 12 horas.</sub>
 
 ## Bastidores do perfil
 
