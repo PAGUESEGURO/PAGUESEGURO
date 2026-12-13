@@ -80,17 +80,17 @@ ${pairs.join("\n")}
 
 ## Atividade no GitHub
 
-<p align="center">
-  <a href="${profile}?tab=overview"><img src="${media}/output/commits.svg" width="48%" alt="Commits públicos no GitHub" /></a>
-  <a href="${profile}?tab=repositories"><img src="${media}/output/linguagens.svg" width="48%" alt="Linguagens dos repositórios públicos" /></a>
-</p>
+<picture>
+  <source media="(max-width: 540px)" srcset="${media}/output/painel-mobile.svg" />
+  <img src="${media}/output/painel.svg" width="100%" alt="Atividade pública de Wesley de Carvalho e distribuição de linguagens dos repositórios públicos" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="${media}/output/contribuicoes-noite.svg" />
   <img src="${media}/output/contribuicoes.svg" alt="Animação das contribuições de Wesley no GitHub" width="100%" />
 </picture>
 
-<sub>Dados públicos do GitHub · Atualização programada a cada 12 horas.</sub>
+<sub><a href="${profile}?tab=overview">Contribuições</a> · <a href="${profile}?tab=repositories">Repositórios públicos</a> · Atualização programada a cada 12 horas.</sub>
 
 ## Bastidores do perfil
 

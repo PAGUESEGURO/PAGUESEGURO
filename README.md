@@ -68,17 +68,17 @@ Na lousa, a curva de `f(x) = (x² − 1)²` desenha o **W** de Wesley. Aqui, [us
 
 ## Atividade no GitHub
 
-<p align="center">
-  <a href="https://github.com/PAGUESEGURO?tab=overview"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/output/commits.svg" width="48%" alt="Commits públicos no GitHub" /></a>
-  <a href="https://github.com/PAGUESEGURO?tab=repositories"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/output/linguagens.svg" width="48%" alt="Linguagens dos repositórios públicos" /></a>
-</p>
+<picture>
+  <source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/output/painel-mobile.svg" />
+  <img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/output/painel.svg" width="100%" alt="Atividade pública de Wesley de Carvalho e distribuição de linguagens dos repositórios públicos" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/output/contribuicoes-noite.svg" />
   <img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/output/contribuicoes.svg" alt="Animação das contribuições de Wesley no GitHub" width="100%" />
 </picture>
 
-<sub>Dados públicos do GitHub · Atualização programada a cada 12 horas.</sub>
+<sub><a href="https://github.com/PAGUESEGURO?tab=overview">Contribuições</a> · <a href="https://github.com/PAGUESEGURO?tab=repositories">Repositórios públicos</a> · Atualização programada a cada 12 horas.</sub>
 
 ## Bastidores do perfil
 
