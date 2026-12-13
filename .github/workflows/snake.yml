@@ -1,42 +1,45 @@
 name: Generate Snake Animation
 
-# ---------------------------------------------------------------------------
-# CORRECAO (15/11/2026): este workflow falhou 93 vezes seguidas.
-#
-# CAUSA RAIZ: o step crazy-max/ghaction-github-pages executa `git push` na
-# branch `output`, mas o GITHUB_TOKEN padrao do GitHub Actions nao tem
-# permissao de escrita no repositorio. Resultado no log:
-#   remote: Permission to PAGUESEGURO/PAGUESEGURO.git denied to github-actions[bot]
-#   fatal: unable to access ... The requested URL returned error: 403
-# Como o workflow roda a cada 12 horas, isso gerava 2 notificacoes de falha
-# por dia no GitHub.
-#
-# CORRECAO: `permissions: contents: write` no nivel do job. E o keep_files
-# para nao apagar conteudo ja publicado na branch output.
-# ---------------------------------------------------------------------------
-
 on:
   schedule:
     - cron: "0 */12 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/snake.yml
+      - scripts/board.py
+      - scripts/test_board.py
 
 permissions:
   contents: write
+
+concurrency:
+  group: contribution-board
+  cancel-in-progress: false
 
 jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Gerar SVG da contribuicao
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Gerar o calendário público
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            calendar/source.svg?palette=github-dark
 
-      - name: Publicar no GitHub Pages (branch output)
+      - name: Validar a rota e desenhar os dois temas
+        run: |
+          python3 scripts/test_board.py calendar/source.svg
+          python3 scripts/board.py calendar/source.svg dist
+
+      - name: Publicar somente os SVGs na branch output
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
