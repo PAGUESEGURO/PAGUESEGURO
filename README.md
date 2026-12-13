@@ -88,3 +88,5 @@ Sou desenvolvedor Full Stack e professor de matemática em Porto Feliz, SP. Cons
 - **[Estúdio visual](https://pagueseguro.github.io/PAGUESEGURO/#estudio)** · Assista ao gráfico animado, movimente sete peças em 3D ou experimente uma aurora em pixel art.
 
 [Como foram feitos os visuais](https://github.com/PAGUESEGURO/PAGUESEGURO/blob/main/docs/visuais.md) · [Falar comigo](mailto:wesleyccs24@gmail.com)
+
+<a href="https://fincontrolx.com.br/"><img src="https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO/main/assets/fincontrolx.svg" width="100%" alt="FinControlX" /></a>

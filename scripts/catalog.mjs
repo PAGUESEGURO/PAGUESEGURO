@@ -12,6 +12,8 @@ const profile = "https://github.com/PAGUESEGURO";
 const media = "https://raw.githubusercontent.com/PAGUESEGURO/PAGUESEGURO";
 const site = "https://pagueseguro.github.io/PAGUESEGURO/";
 const gallery = site + "#projetos";
+const fincontrolx = projects.find((project) => project.id === "fincontrolx");
+assert.ok(fincontrolx, "O rodapé precisa do link do FinControlX.");
 const stats = "https://github-readme-stats.vercel.app/api";
 const theme =
   "username=PAGUESEGURO&locale=pt-br&bg_color=111214&title_color=EAC78C&text_color=E8E9EE&icon_color=EAC78C&border_color=393633&border_radius=14&disable_animations=true";
@@ -112,6 +114,8 @@ ${pairs.join("\n")}
 - **[Estúdio visual](${site}#estudio)** · Assista ao gráfico animado, movimente sete peças em 3D ou experimente uma aurora em pixel art.
 
 [Como foram feitos os visuais](${profile}/PAGUESEGURO/blob/main/docs/visuais.md) · [Falar comigo](mailto:wesleyccs24@gmail.com)
+
+<a href="${fincontrolx.url}"><img src="${media}/main/assets/fincontrolx.svg" width="100%" alt="FinControlX" /></a>
 `;
 if (process.argv.includes("--check")) {
   assert.equal(

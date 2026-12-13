@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 323" width="1220" height="323" role="img" aria-labelledby="wordmark">
+  <title id="wordmark">FinControlX</title>
+  <rect width="1220" height="323" fill="#090F1B"/>
+  <g fill="#C6A15B" fill-rule="evenodd" transform="translate(42 278)">
+    <path id="F" transform="scale(1 .77)"
+      d="M0-200H89V-154H46V-119H84V-75H46V0H0Z"/>
+    <path id="I" transform="translate(103) scale(1 .815)"
+      d="M0-200H46V0H0Z"/>
+    <path id="N1" transform="translate(163) scale(1 .855)"
+      d="M0-200H43L66-95 63-200H100V0H58L34-107 37 0H0Z"/>
+    <path id="C" transform="translate(277) scale(1 .905)"
+      d="M93-115H50V-153Q50-164 46.5-164T43-153V-47Q43-36 46.5-36T50-47V-92H93V-61C93-15 81 4 46.5 4S0-15 0-61V-139C0-185 12-204 46.5-204S93-185 93-139Z"/>
+    <path id="O1" transform="translate(384) scale(1 .955)"
+      d="M47-204C82-204 94-185 94-139V-61C94-15 82 4 47 4S0-15 0-61V-139C0-185 12-204 47-204ZM47-166Q43.5-166 43.5-155V-45Q43.5-34 47-34T50.5-45V-155Q50.5-166 47-166Z"/>
+    <path id="N2" transform="translate(492)"
+      d="M0-200H43L66-95 63-200H100V0H58L34-107 37 0H0Z"/>
+    <path id="T" transform="translate(606) scale(1 1.055)"
+      d="M0-200H103V-155H75V0H28V-155H0Z"/>
+    <path id="R" transform="translate(723) scale(1 1.115)"
+      d="M0-200H49C84-200 94-187 94-146V-140C94-118 91-107 81-102C92-96 95-83 95-64V0H51V-73C51-84 50-87 44-87V0H0ZM44-160V-125C50-125 51-127 51-139V-146C51-158 50-160 44-160Z"/>
+    <path id="O2" transform="translate(832) scale(1 1.17)"
+      d="M47-204C82-204 94-185 94-139V-61C94-15 82 4 47 4S0-15 0-61V-139C0-185 12-204 47-204ZM47-166Q43.5-166 43.5-155V-45Q43.5-34 47-34T50.5-45V-155Q50.5-166 47-166Z"/>
+    <path id="L" transform="translate(940) scale(1 1.22)"
+      d="M0-200H46V-41H82V0H0Z"/>
+    <path id="X" transform="translate(1036) scale(1 1.265)"
+      d="M2-200H47L54-139 62-200H106L87-104 108 0H63L54-68 46 0H0L21-104Z"/>
+  </g>
+  <path d="M38 307.5H1190" stroke="#C6A15B" stroke-opacity=".45"/>
+</svg>
