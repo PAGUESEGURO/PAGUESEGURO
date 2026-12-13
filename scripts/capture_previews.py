@@ -5,22 +5,16 @@ Run: python scripts/capture_previews.py
 """
 from pathlib import Path
 import argparse
+import json
 import subprocess
 import tempfile
 import time
 
 from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeoutError
 
-SITES = [
-    ("concursopro", "https://concursopro.fincontrolx.com.br/"),
-    ("zakanfit", "https://zakanfit.fincontrolx.com.br/"),
-    ("cyber-security", "https://cyber-security.fincontrolx.com.br/"),
-    ("estagiopro", "https://estagiopro.fincontrolx.com.br/"),
-    ("prof-matematica", "https://prof-matematica.fincontrolx.com.br/"),
-    ("teacherleticia", "https://teacherleticia.fincontrolx.com.br/"),
-    ("fincontrolx", "https://fincontrolx.com.br/"),
-]
 ROOT = Path(__file__).resolve().parents[1]
+PROJECTS = json.loads((ROOT / "portfolio/projects.json").read_text(encoding="utf-8"))
+SITES = [(project["id"], project["url"]) for project in PROJECTS]
 
 
 def encode(source: Path, target: Path, *options: str) -> None:

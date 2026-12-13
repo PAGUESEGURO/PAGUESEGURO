@@ -1,0 +1,28 @@
+{
+  "name": "portfolio-wesley",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "predev": "node ../scripts/catalog.mjs --check",
+    "dev": "vite --host 127.0.0.1",
+    "build": "node ../scripts/catalog.mjs --check && vite build --base=./",
+    "preview": "vite preview --host 127.0.0.1",
+    "catalog": "node ../scripts/catalog.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "5.3.2",
+    "@fontsource-variable/space-grotesk": "5.3.1",
+    "@react-three/fiber": "9.8.2",
+    "@react-three/rapier": "2.2.0",
+    "lucide-react": "1.91.0",
+    "pixelfx": "https://codeload.github.com/patch-gg/pixelfx/tar.gz/5294518ce7c72e48b6100a744596e0acf57f2826",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "vite": "7.3.8"
+  }
+}

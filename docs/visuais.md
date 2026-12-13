@@ -1,0 +1,43 @@
+# Como o portfólio funciona
+
+[Visitar a galeria](https://pagueseguro.github.io/PAGUESEGURO/) · [Voltar ao perfil](https://github.com/PAGUESEGURO)
+
+## Os sete sites
+
+[projects.json](../portfolio/projects.json) define os nomes, as URLs, a ordem e as cores do ConcursoPro, Cyber Security, Estágio Pro, FinControlX, Prof. Matemática, Teacher Letícia e Zakan Fit. A lista alimenta o gerador do perfil, a página interativa, o componente para Next.js e a [captura de prévias](previews.md). A publicação só usa essa seleção explícita.
+
+O README combina imagens estáticas e links individuais. O site oferece controles de vídeo e carrega a física 3D e os efeitos em pixel art apenas quando solicitados.
+
+## Atividade
+
+- [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats) gera os dois cartões. Ajuste a constante `theme` em [catalog.mjs](../scripts/catalog.mjs) para trocar o fundo, as bordas, os ícones e o texto diretamente pela URL. A disponibilidade e a atualização dos números dependem do serviço externo.
+- [Platane/snk](https://github.com/Platane/snk) produz os SVGs claro e escuro de contribuições. O [workflow](../.github/workflows/snake.yml) publica na branch `output` a cada 12 horas.
+- [Awesome GitHub Profile README](https://github.com/abhisheknaiidu/awesome-github-profile-readme) serviu de referência para a organização dos destaques e das estatísticas.
+
+## Bastidores e estúdio
+
+As visualizações históricas retratam apenas o repositório público do perfil até a [revisão 8240a99](https://github.com/PAGUESEGURO/PAGUESEGURO/commit/8240a9990d4ff3646b110d04a70d838339959841). São 28 commits e 95 alterações em arquivos. Um mesmo arquivo pode aparecer mais de uma vez. Os dados do filme e da tabela usam dias UTC. Datas exibidas por outros serviços podem seguir outro fuso.
+
+- [Git-Sim](https://github.com/initialcommit-com/git-sim) gerou o [diagrama da branch](../portfolio/public/media/git-branch.svg) com `git-sim --img-format svg branch proxima-versao`. A referência é simulada.
+- [Gource](https://github.com/acaudwell/Gource) desenhou a árvore de arquivos em vídeo. A versão para web usa H.264 sem áudio em 1280 × 720, acelerada em 2×.
+- [PyGWalker](https://github.com/Kanaries/pygwalker) transforma os dados públicos em uma visualização explorável no navegador. A tabela inclui apenas dia, hash curto, pasta, formato, operação e contagem. O arquivo [CSV](../portfolio/public/media/atividade.csv) acompanha a página.
+- O filme **O ritmo dos commits** tem desenho original em Canvas e usa o estilo [Data Storytelling de Lemo-Opuscar, por Lemomo (LemoLab)](https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/dataviz). A adaptação usa a série do perfil, rótulos em português e eixos por dia ativo. [Licença da referência](https://creativecommons.org/licenses/by/4.0/).
+- **Sete peças** usa [React Three Fiber](https://github.com/pmndrs/react-three-fiber) com [React Three Rapier](https://github.com/pmndrs/react-three-rapier) para simular colisões e impulsos. Cada cor corresponde a um projeto. A cena requer WebGL.
+- **Aurora** usa o efeito [PixelFX](https://github.com/patch-gg/pixelfx) com uma segunda paleta dourada. [Licença MIT de Patch e Hugo Duprez](../portfolio/public/PixelFX-LICENSE.txt).
+
+## Atualizar e testar
+
+Use Node.js 22.12+ ou 24. Dentro de `portfolio/` execute os comandos abaixo.
+
+```sh
+npm ci
+npm run catalog
+npm run build
+npm run preview
+```
+
+`npm run catalog` regenera o README e copia os pôsteres e vídeos selecionados. O build recusa divergências entre o README e os dados. A pasta `portfolio/dist` contém os artefatos estáticos que vão para a raiz da branch `gh-pages`, mantendo o histórico de publicações. A branch `output` é exclusiva do gráfico de contribuições.
+
+Na raiz do repositório, com Python e o Chromium do Playwright instalados, rode `python scripts/test_gallery.py`. Os testes verificam os endereços, as sete prévias, as quatro larguras, as cenas e o carregamento do PyGWalker.
+
+Para regenerar a série histórica, instale [as dependências de visualização](../scripts/requirements-visuals.txt) em um ambiente Python 3.12 isolado. Execute `python scripts/activity.py` na raiz e `node film.mjs` dentro de `portfolio/` com o FFmpeg no PATH. Para mudar o período, atualize também as datas, os números e as referências da página. Os vídeos e o explorador representam o recorte documentado. A geração automática é reservada aos cartões e à animação de contribuições.

@@ -18,6 +18,6 @@ Confira os arquivos antes de publicar. Nenhuma prévia deve mostrar dados de uma
 
 ## Portfólio em Next.js
 
-O arquivo `components/ProjectShowcase.tsx` usa React e Tailwind. Copie o componente e `public/previews/` para os caminhos equivalentes da aplicação. O primeiro projeto recebe a largura da grade. O vídeo é silencioso e o componente apresenta uma imagem estática quando a pessoa prefere movimento reduzido.
+O arquivo `components/ProjectShowcase.tsx` usa React e Tailwind. A lista e a ordem vêm de `portfolio/projects.json`. Copie esse JSON junto com o componente, mantendo a estrutura de pastas. Copie o componente e `public/previews/` para os caminhos equivalentes da aplicação. O primeiro projeto recebe a largura da grade. O vídeo é silencioso e o componente apresenta uma imagem estática quando a pessoa prefere movimento reduzido.
 
 Sem `--site` o script atualiza os sete destaques do portfólio web. Os seis projetos anteriores conservam a geração de WebP animado para compatibilidade. O README não depende dessas animações.

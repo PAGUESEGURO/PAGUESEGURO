@@ -1,0 +1,8 @@
+portfolio/node_modules/
+portfolio/dist/
+portfolio/public/sites/
+.venv/
+__pycache__/
+*.pyc
+.vercel/
+.env*

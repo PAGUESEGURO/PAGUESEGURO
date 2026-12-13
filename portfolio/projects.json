@@ -1,0 +1,65 @@
+[
+  {
+    "id": "concursopro",
+    "name": "ConcursoPro",
+    "url": "https://concursopro.fincontrolx.com.br/",
+    "category": "Carreira",
+    "summary": "Concursos públicos por formação e tempo de viagem.",
+    "description": "Informe sua cidade e quanto tempo pode viajar. Compare oportunidades no mapa, confira prazos e abra o edital oficial.",
+    "color": "#C4FB50"
+  },
+  {
+    "id": "cyber-security",
+    "name": "Cyber Security",
+    "url": "https://cyber-security.fincontrolx.com.br/",
+    "category": "Segurança",
+    "summary": "Segurança digital para empresas.",
+    "description": "Conheça os serviços disponíveis para proteger informações, reduzir riscos e manter a operação de uma empresa.",
+    "color": "#75AAFF"
+  },
+  {
+    "id": "estagiopro",
+    "name": "Estágio Pro",
+    "url": "https://estagiopro.fincontrolx.com.br/",
+    "category": "Universidade",
+    "summary": "Estágio, TCC e formatação ABNT.",
+    "description": "Encontre ferramentas para organizar as etapas do estágio, preparar trabalhos acadêmicos e conferir a formatação.",
+    "color": "#FFCF70"
+  },
+  {
+    "id": "fincontrolx",
+    "name": "FinControlX",
+    "url": "https://fincontrolx.com.br/",
+    "category": "Finanças",
+    "summary": "Organização das finanças pessoais.",
+    "description": "Acompanhe receitas e despesas em um só lugar e entenda como os gastos do mês afetam seu orçamento.",
+    "color": "#59E9AD"
+  },
+  {
+    "id": "prof-matematica",
+    "name": "Prof. Matemática",
+    "url": "https://prof-matematica.fincontrolx.com.br/",
+    "category": "Educação",
+    "summary": "Diagnóstico e aulas de matemática.",
+    "description": "Identifique os assuntos que pedem mais atenção e conheça o acompanhamento individual em matemática.",
+    "color": "#A8BAFA"
+  },
+  {
+    "id": "teacherleticia",
+    "name": "Teacher Letícia",
+    "url": "https://teacherleticia.fincontrolx.com.br/",
+    "category": "Idiomas",
+    "summary": "Aulas particulares de inglês.",
+    "description": "Conheça a professora, a proposta das aulas e as opções de acompanhamento para aprender inglês.",
+    "color": "#FFABBA"
+  },
+  {
+    "id": "zakanfit",
+    "name": "Zakan Fit",
+    "url": "https://zakanfit.fincontrolx.com.br/",
+    "category": "Esporte",
+    "summary": "Treinos e gestão para academias.",
+    "description": "Conheça os recursos que conectam a rotina da academia ao acompanhamento dos treinos de cada aluno.",
+    "color": "#D5AAFF"
+  }
+]
