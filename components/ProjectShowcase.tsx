@@ -1,6 +1,7 @@
 "use client";
 
 const projects = [
+  { name: "ConcursoPro", slug: "concursopro", url: "https://concursopro.fincontrolx.com.br/", description: "Concursos por formação, cidade e tempo estimado de viagem." },
   { name: "Zakan Fit", slug: "zakanfit", url: "https://zakanfit.fincontrolx.com.br/", description: "Tecnologia e experiências para o universo fitness." },
   { name: "Cyber Security", slug: "cyber-security", url: "https://cyber-security.fincontrolx.com.br/", description: "Segurança da informação e continuidade para empresas." },
   { name: "Estágio Pro", slug: "estagiopro", url: "https://estagiopro.fincontrolx.com.br/", description: "Ferramentas e orientação para a jornada acadêmica." },
@@ -19,8 +20,8 @@ export function ProjectShowcase() {
         <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {projects.map((project) => (
             <a key={project.slug} href={project.url} target="_blank" rel="noopener noreferrer"
-              className="group overflow-hidden rounded-2xl border border-zinc-800 bg-[#121215] transition-colors hover:border-[#D4AF37] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FACC15]">
-              <div className="relative aspect-[16/10] overflow-hidden bg-black">
+              className="group first:sm:col-span-2 first:lg:col-span-3 overflow-hidden rounded-2xl border border-zinc-800 bg-[#121215] transition-colors hover:border-[#D4AF37] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FACC15]">
+              <div className={project.slug === "concursopro" ? "relative aspect-[32/25] overflow-hidden bg-black" : "relative aspect-[16/10] overflow-hidden bg-black"}>
                 <video src={`/previews/${project.slug}.mp4`} poster={`/previews/${project.slug}.jpg`} autoPlay loop muted playsInline preload="none" aria-hidden="true"
                   className="h-full w-full object-cover object-top transition-transform duration-500 motion-reduce:hidden group-hover:scale-[1.03]" />
                 <img src={`/previews/${project.slug}.jpg`} alt="" className="hidden h-full w-full object-cover object-top motion-reduce:block" />

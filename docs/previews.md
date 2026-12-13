@@ -1,13 +1,23 @@
 # Prévias dos projetos
 
-O README usa os WebPs animados em `public/previews/`. Os mesmos projetos têm vídeos MP4 e imagens JPG para uso em páginas web. As gravações são públicas e não envolvem login nem ações nos sites.
+O perfil usa o cabeçalho vetorial `assets/perfil.svg` e uma imagem estática do ConcursoPro em `public/previews/concursopro.jpg`. Mantenha a imagem vinculada à aplicação e atualize o texto alternativo quando a jornada mudar.
 
-## Atualizar as gravações
+## Capturar a página publicada
 
-Instale Python, FFmpeg, `playwright` (`python -m pip install playwright`) e o navegador (`python -m playwright install chromium`). Na raiz do repositório, execute `python scripts/capture_previews.py`.
+Instale FFmpeg, Python, Playwright e Chromium. Execute na raiz deste repositório.
 
-O Playwright grava em sua taxa nativa; não garante captura real em 60 fps. As prévias WebP são otimizadas para 12 fps e 640 pixels de largura. Revise os arquivos antes de publicá-los, especialmente depois de mudanças nas páginas.
+```sh
+python -m pip install playwright
+python -m playwright install chromium
+python scripts/capture_previews.py --site concursopro
+```
 
-## Usar no site
+A captura do ConcursoPro espera o primeiro resultado e as fontes. Usa um navegador temporário sem login, seleciona apenas os cookies essenciais e volta ao topo. Produz um JPG de 1.280 × 1.000 px para o GitHub e um MP4 para o componente web. O parâmetro opcional `--mobile arquivo.png` registra a visão de 390 × 844 px com densidade 2×.
 
-Copie `components/ProjectShowcase.tsx` para uma aplicação Next.js com React e Tailwind e copie `public/previews/` para a pasta `public/previews/` dessa aplicação. O componente usa MP4 silencioso, imagem de apoio e alternativa estática para preferência de movimento reduzido. Ajuste o local de importação e inclua `<ProjectShowcase />` na página escolhida.
+Confira os arquivos antes de publicar. Nenhuma prévia deve mostrar dados de uma conta ou do dispositivo de quem executa o script. A captura falha quando a lista está vazia para evitar publicar uma tela de erro como apresentação do produto.
+
+## Portfólio em Next.js
+
+O arquivo `components/ProjectShowcase.tsx` usa React e Tailwind. Copie o componente e `public/previews/` para os caminhos equivalentes da aplicação. O primeiro projeto recebe a largura da grade. O vídeo é silencioso e o componente apresenta uma imagem estática quando a pessoa prefere movimento reduzido.
+
+Sem `--site` o script atualiza os sete destaques do portfólio web. Os seis projetos anteriores conservam a geração de WebP animado para compatibilidade. O README não depende dessas animações.
