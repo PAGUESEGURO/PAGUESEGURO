@@ -10,6 +10,7 @@ on:
       - .github/workflows/snake.yml
       - scripts/board.py
       - scripts/cards.py
+      - scripts/painel.py
       - scripts/test_board.py
 
 permissions:
@@ -49,6 +50,9 @@ jobs:
 
       - name: Validar os cartões públicos
         run: python3 scripts/cards.py previous dist
+
+      - name: Alinhar os cartões para desktop e celular
+        run: python3 scripts/painel.py dist
 
       - name: Publicar somente os SVGs na branch output
         uses: crazy-max/ghaction-github-pages@v3.1.0
