@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="434" height="432" viewBox="0 0 434 432" role="img" aria-label="45 commits. HTML 97.57% · Python 1.13% · JavaScript 0.87% · CSS 0.31% · TypeScript 0.12%">
+  <style>text{font-family:Arial,Helvetica,sans-serif} .heading{font-weight:700;font-size:23px;fill:#FFD893}</style>
+  
+  <g id="activity">
+    <rect x=".75" y=".75" rx="17" width="432.5" height="204.5" fill="#0B1423" stroke="#293D58" stroke-width="1.5"/>
+    <text class="heading" x="26" y="45">Atividade pública</text>
+    <g transform="translate(0 30)">
+      <text x="25" y="113" fill="#FFFBF2" font-size="52" font-weight="700" letter-spacing="-2">45<tspan dx="11" font-size="21" font-weight="500" fill="#BECFE5" letter-spacing="0">commits</tspan></text>
+      <g transform="translate(254 94)" fill="#0B1423" stroke-linecap="round" stroke-width="3.5" stroke="#62E6C3">
+        <path d="M0 13H150"/>
+        <path d="M8 13C40 13 26-20 57-20H87C119-20 105 13 139 13" stroke="#FFD18A"/>
+        <circle cx="8" cy="13" r="7"/><circle cx="73" cy="13" r="7"/><circle cx="140" cy="13" r="7"/>
+        <circle cx="73" cy="-20" r="7" stroke="#FFD18A"/>
+      </g>
+    </g>
+  </g>
+  <g id="languages" transform="translate(0 226)">
+    <rect x=".75" y=".75" rx="17" width="432.5" height="204.5" fill="#0B1423" stroke="#293D58" stroke-width="1.5"/>
+    <text class="heading" x="26" y="45">Linguagens públicas</text>
+    <clipPath id="rounded"><rect width="382" height="12" x="26" y="68" rx="6"/></clipPath>
+    <rect x="26.00" y="68" width="372.97" height="12" fill="#62E6C3" clip-path="url(#rounded)"/>
+    <circle cx="32" cy="110" r="6" fill="#62E6C3"/>
+    <text x="46" y="116" fill="#F3F6FC" font-size="18" font-weight="600">HTML<tspan fill="#C1CFE4" font-weight="400" dx="7">97,57%</tspan></text>
+    <rect x="398.72" y="68" width="4.57" height="12" fill="#FFD18A" clip-path="url(#rounded)"/>
+    <circle cx="226" cy="110" r="6" fill="#FFD18A"/>
+    <text x="240" y="116" fill="#F3F6FC" font-size="18" font-weight="600">Python<tspan fill="#C1CFE4" font-weight="400" dx="7">1,13%</tspan></text>
+    <rect x="403.03" y="68" width="3.57" height="12" fill="#92B7FF" clip-path="url(#rounded)"/>
+    <circle cx="32" cy="140" r="6" fill="#92B7FF"/>
+    <text x="46" y="146" fill="#F3F6FC" font-size="18" font-weight="600">JavaScript<tspan fill="#C1CFE4" font-weight="400" dx="7">0,87%</tspan></text>
+    <rect x="406.36" y="68" width="1.43" height="12" fill="#DBA3FC" clip-path="url(#rounded)"/>
+    <circle cx="226" cy="140" r="6" fill="#DBA3FC"/>
+    <text x="240" y="146" fill="#F3F6FC" font-size="18" font-weight="600">CSS<tspan fill="#C1CFE4" font-weight="400" dx="7">0,31%</tspan></text>
+    <rect x="407.54" y="68" width="0.71" height="12" fill="#FF978D" clip-path="url(#rounded)"/>
+    <circle cx="32" cy="170" r="6" fill="#FF978D"/>
+    <text x="46" y="176" fill="#F3F6FC" font-size="18" font-weight="600">TypeScript<tspan fill="#C1CFE4" font-weight="400" dx="7">0,12%</tspan></text>
+  </g>
+</svg>
